@@ -1,0 +1,31 @@
+# Illustrative Indian-city road dataset.
+# Format: CITY,id,name or ROAD,sourceId,destinationId,distanceKm
+CITY,0,Delhi
+CITY,1,Dehradun
+CITY,2,Chandigarh
+CITY,3,Jaipur
+CITY,4,Agra
+CITY,5,Lucknow
+CITY,6,Kanpur
+CITY,7,Amritsar
+CITY,8,Shimla
+CITY,9,Haridwar
+CITY,10,Rishikesh
+CITY,11,Meerut
+
+ROAD,0,1,250
+ROAD,0,2,240
+ROAD,0,3,280
+ROAD,0,4,210
+ROAD,0,11,70
+ROAD,1,9,55
+ROAD,1,10,45
+ROAD,1,8,210
+ROAD,2,7,230
+ROAD,2,8,115
+ROAD,3,4,240
+ROAD,4,5,330
+ROAD,4,6,290
+ROAD,5,6,80
+ROAD,9,10,20
+ROAD,9,11,120
